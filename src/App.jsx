@@ -5,7 +5,7 @@ import Sundayimage from "./components/Sundayimage";
 const App = () =>{
   return (
     <>
-    < Cursor/>
+    {/* < Cursor/> */}
     < Sundayimage/>
     </>
   )
